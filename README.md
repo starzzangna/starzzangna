@@ -10,11 +10,15 @@ React, Next.js, TypeScript로 여행 상품을 탐색하는 고객 화면과 프
 
 [장애 복구 데모](https://relay-deploy-monitor.starzzangna.chatgpt.site/)에서 **연결 중단**과 **연결 복구**를 차례로 눌러 보세요. [순서 보장 테스트](https://github.com/starzzangna/relay-deploy-monitor/blob/cd2ea5fc24bfb3eaf373743d103db5be9813f948/tests/sequence.test.ts)와 [합성 로그 1만 건의 렌더링 측정](https://github.com/starzzangna/relay-deploy-monitor/blob/cd2ea5fc24bfb3eaf373743d103db5be9813f948/docs/benchmark.json)도 공개했습니다.
 
+**기술 글** · [배포 로그가 1, 2, 4 순서로 왔다면 어디서부터 다시 받아야 할까?](https://starzzangna.github.io/starzzangna/relay/)
+
 ## 다음 주에도 같은 프로젝트를 비교할 수 있습니다
 
 [GitTrend Studio](https://github.com/starzzangna/gittrend-studio)는 주간 기록을 버전별로 저장하고 두 주의 버전과 검색 조건, 후보를 URL로 복원합니다. 6주치 전체와 비교해 첫 화면의 압축 전 JSON을 212,079 B에서 49,036 B로 줄였습니다.
 
 [두 후보 비교표](https://starzzangna.github.io/gittrend-studio/?week=2026-12-14&v=691b0aceb439ce17&base=84223509e52c7145&pick=mksglu%2Fcontext-mode%2CRinDig%2Ficm-architect&compare=1)에서 원문 근거를 펼쳐 보세요. [조회 범위와 검증 기록](https://github.com/starzzangna/gittrend-studio/blob/d7efb868569768fb0532a77d6808486f2b065de9/docs/verification.md)에서 무엇을 측정했는지 확인할 수 있습니다.
+
+**기술 글** · [공유한 비교표가 다음 주에도 같으려면 URL에 무엇을 남겨야 할까?](https://starzzangna.github.io/starzzangna/gittrend-studio/)
 
 ## 실무에서 맡은 일
 
