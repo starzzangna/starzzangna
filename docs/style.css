@@ -1,0 +1,65 @@
+*{box-sizing:border-box}
+:root{--ink:#132e38;--accent:#006861;--line:#cddedc;--wash:#edf6f4;--muted:#435f67;--paper:#fcfdfb}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.015em}
+.studio{--accent:#384c9b;--line:#d4dcf0;--wash:#f0f3fc}
+a{color:var(--accent);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid #d47710;outline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+.skip{position:absolute;transform:translateY(-150%);background:white;padding:8px}
+.skip:focus{transform:none}
+header{border-bottom:1px solid var(--line)}
+header nav,main,footer{max-width:810px;margin:auto;padding:0 24px}
+header nav,footer nav,.meta{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px}
+header nav{padding-block:20px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.brand{font-size:19px;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+.brand span{color:var(--accent);margin-right:7px;font-family:monospace}
+.meta{margin:46px 0 12px;color:var(--accent);font-weight:700}
+time{font-size:14px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,40px);margin:0 0 30px}
+h2{font-size:clamp(22px,3vw,26px);margin:56px 0 14px;scroll-margin-top:18px}
+p,li{color:#243d46}p{margin:16px 0}strong{color:var(--ink)}ul,ol{padding-left:24px}li::marker{color:var(--accent);font-weight:bold}li+li{margin-top:12px}
+figure,details,.table,pre{margin:28px 0}
+figure{padding:22px;background:var(--wash);border-radius:12px}
+figcaption{text-align:center;color:var(--accent);font-size:15px;font-weight:650;margin-top:12px}
+.flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.flow b{background:white;border:1px solid var(--line);border-radius:7px;padding:6px 16px;font-size:16px;font-variant-numeric:tabular-nums}
+.flow .gap{border:dashed 1px #934b24;color:#903709;background:#fff6ed}
+.flow .result{color:white;background:var(--accent);border-color:var(--accent)}
+details{padding:12px 0;border-block:1px solid var(--line);font-size:15px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details ol{margin-bottom:6px}details li+li{margin-top:3px}
+.table{overflow-x:auto}
+table{width:100%;font-size:15px;line-height:1.65;border-collapse:collapse}
+th,td{padding:12px 13px;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--wash);color:var(--accent)}
+th:not([align]){text-align:left}
+td:first-child{min-width:96px}
+code{font:.91em/1.7 ui-monospace,Consolas,monospace;color:var(--accent);background:var(--wash);border-radius:4px;padding:.1em .28em;overflow-wrap:anywhere}
+pre{padding:22px;overflow:auto;background:#112f3a;border-radius:10px}
+pre code{background:none;color:#e6f8f7;padding:0}
+footer{padding-bottom:48px;margin-top:58px}
+footer nav{padding-top:20px;border-top:1px solid var(--line)}
+footer nav a:last-child{font-weight:700}
+.listing{padding:27px 0 36px;border-top:1px solid var(--line)}
+.listing .meta{margin-top:0}
+.listing h2{margin:10px 0}
+.listing h2 a{color:var(--ink);text-decoration:none}
+.listing h2 a:hover{text-decoration:underline}
+.listing p{margin-bottom:0}
+@media(max-width:600px){
+ body{font-size:16px;line-height:1.82}
+ header nav,main,footer{padding-inline:18px}
+ header nav{padding-block:14px}
+ .meta{margin-top:28px;gap:5px;font-size:14px}
+ h1{margin-bottom:20px}h2{margin-top:40px}
+ .flow{gap:6px}.flow b{font-size:14px;padding:5px 9px}
+ figure{padding:18px 10px}figcaption{font-size:14px}
+ th,td{font-size:14px;padding:10px 7px}td:first-child{min-width:66px}
+ .wide table{min-width:494px}
+ .wide:before{content:"표를 좌우로 스크롤할 수 있습니다";display:block;font-size:13px;color:var(--muted);margin:0 0 6px}
+ pre{padding:15px}
+}
+@media print{header,footer,details,.wide:before{display:none!important}pre{white-space:pre-wrap}pre code{color:black}.table{overflow:visible}h2{break-after:avoid}tr,pre{break-inside:avoid}}

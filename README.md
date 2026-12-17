@@ -1,4 +1,4 @@
-# 조정민 | Frontend Developer
+# Frontend Developer
 
 React, Next.js, TypeScript로 여행 상품을 탐색하는 고객 화면과 프로모션을 제작하고 배포하는 운영 도구를 개발했습니다. 실무에서 다룬 문제를 공개 코드로 설명하기 위해 두 가지 개인 프로젝트를 만들었습니다.
 
